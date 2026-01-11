@@ -12,7 +12,7 @@ class Hero {
         Monge: "Artes Marciais",
         Ninja: "Shuriken",
     };
-    
+
     const attack = attacks[this.type];
 
     if (!attack) {
@@ -24,13 +24,12 @@ class Hero {
   }
 }
 
-const hero1 = new Hero("Arthas", 30, "Guerreiro");
-hero1.attack();
-const hero2 = new Hero("Jaina", 28, "Mago");
-hero2.attack();
-const hero3 = new Hero("Lee", 25, "Monge");
-hero3.attack();
-const hero4 = new Hero("Naruto", 22, "Ninja");
-hero4.attack();
-const heroi5 = new Hero("Jack", 40, "Pirata");
-heroi5.attack();
+const heroes = [
+    new Hero("Arthas", 30, "Guerreiro"),
+    new Hero("Jaina", 28, "Mago"),
+    new Hero("Lee", 25, "Monge"),
+    new Hero("Naruto", 22, "Ninja"),
+    new Hero("Jack", 40, "Pirata")
+];
+
+heroes.forEach(hero => hero.attack());
