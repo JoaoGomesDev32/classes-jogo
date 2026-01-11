@@ -6,21 +6,22 @@ class Hero {
     }
 
     attack() {
+        let attack = "";
+
         if (this.type === "Mago") {
-            let attack = "Magia";
-            console.log(`O ${this.type} atacou usando ${attack}!`);
+            attack = "Magia";
         } else if (this.type === "Guerreiro") {
-            let attack = "Espada";
-            console.log(`O ${this.type} atacou usando ${attack}!`);
+            attack = "Espada";
         } else if (this.type === "Monge") {
-            let attack = "Artes Marciais";
-            console.log(`O ${this.type} atacou usando ${attack}!`);
+            attack = "Artes Marciais";
         } else if (this.type === "Ninja") {
-            let attack = "Shuriken";
-            console.log(`O ${this.type} atacou usando ${attack}!`);
+            attack = "Shuriken";
         } else {
             console.log("Tipo de herói desconhecido!");
-        }     
+            return;
+        }
+
+        console.log(`O ${this.type} atacou usando ${attack}!`);
     }
 }
 
