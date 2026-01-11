@@ -1,10 +1,3 @@
-const attacks = {
-  Mago: "Magia",
-  Guerreiro: "Espada",
-  Monge: "Artes Marciais",
-  Ninja: "Shuriken",
-};
-
 class Hero {
   constructor(name, age, type) {
     this.name = name;
@@ -13,6 +6,13 @@ class Hero {
   }
 
   attack() {
+    const attacks = {
+        Mago: "Magia",
+        Guerreiro: "Espada",
+        Monge: "Artes Marciais",
+        Ninja: "Shuriken",
+    };
+    
     const attack = attacks[this.type];
 
     if (!attack) {
